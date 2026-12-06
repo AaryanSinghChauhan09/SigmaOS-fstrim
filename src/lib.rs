@@ -63,9 +63,15 @@ pub struct TrimTarget {
 
 impl TrimTarget {
     /// Creates a new trim target.
-    pub fn new(mount_point: String, device: String, filesystem: String) -> Result<Self, FstrimError> {
+    pub fn new(
+        mount_point: String,
+        device: String,
+        filesystem: String,
+    ) -> Result<Self, FstrimError> {
         if mount_point.is_empty() || device.is_empty() {
-            return Err(FstrimError::InvalidMount("mount point and device required".into()));
+            return Err(FstrimError::InvalidMount(
+                "mount point and device required".into(),
+            ));
         }
         Ok(Self {
             mount_point,
@@ -155,7 +161,12 @@ impl FstrimManager {
             }
         }
 
-        Ok(Self { targets, history, periodic_enabled, state_path })
+        Ok(Self {
+            targets,
+            history,
+            periodic_enabled,
+            state_path,
+        })
     }
 
     /// Persists state to disk.
@@ -208,7 +219,13 @@ impl FstrimManager {
     }
 
     /// Records a trim operation on a target.
-    pub fn record_trim(&mut self, mount_point: &str, bytes_trimmed: u64, duration_ms: u64, success: bool) {
+    pub fn record_trim(
+        &mut self,
+        mount_point: &str,
+        bytes_trimmed: u64,
+        duration_ms: u64,
+        success: bool,
+    ) {
         self.history.push(TrimRecord {
             mount_point: mount_point.to_string(),
             at: Utc::now(),
@@ -244,7 +261,12 @@ mod tests {
     use tempfile::tempdir;
 
     fn target(mp: &str) -> TrimTarget {
-        TrimTarget::new(mp.to_string(), "/dev/nvme0n1".to_string(), "ext4".to_string()).unwrap()
+        TrimTarget::new(
+            mp.to_string(),
+            "/dev/nvme0n1".to_string(),
+            "ext4".to_string(),
+        )
+        .unwrap()
     }
 
     #[test]
@@ -258,7 +280,9 @@ mod tests {
 
     #[test]
     fn test_target_validation() {
-        assert!(TrimTarget::new("".to_string(), "/dev/sda".to_string(), "ext4".to_string()).is_err());
+        assert!(
+            TrimTarget::new("".to_string(), "/dev/sda".to_string(), "ext4".to_string()).is_err()
+        );
         assert!(TrimTarget::new("/".to_string(), "".to_string(), "ext4".to_string()).is_err());
     }
 

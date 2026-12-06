@@ -32,15 +32,26 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
     match args[1].as_str() {
         "targets" => {
             for t in mgr.list_targets() {
-                println!("{} dev={} fs={} support={:?} enabled={} interval={}h trimmed={} count={}",
-                    t.mount_point, t.device, t.filesystem, t.support,
-                    t.enabled, t.interval_hours, t.total_trimmed_bytes, t.trim_count);
+                println!(
+                    "{} dev={} fs={} support={:?} enabled={} interval={}h trimmed={} count={}",
+                    t.mount_point,
+                    t.device,
+                    t.filesystem,
+                    t.support,
+                    t.enabled,
+                    t.interval_hours,
+                    t.total_trimmed_bytes,
+                    t.trim_count
+                );
             }
         }
         "due" => {
             for t in mgr.due_targets() {
-                println!("{} (last trim: {:?})", t.mount_point,
-                    t.last_trim.map(|t| t.to_string()));
+                println!(
+                    "{} (last trim: {:?})",
+                    t.mount_point,
+                    t.last_trim.map(|t| t.to_string())
+                );
             }
         }
         "add" => {
@@ -93,7 +104,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             if let Some(t) = mgr.targets.get_mut(&args[2]) {
                 t.enabled = args[1] == "enable";
                 mgr.save()?;
-                println!("{}", if args[1] == "enable" { "Enabled" } else { "Disabled" });
+                println!(
+                    "{}",
+                    if args[1] == "enable" {
+                        "Enabled"
+                    } else {
+                        "Disabled"
+                    }
+                );
             } else {
                 eprintln!("Target not found");
                 process::exit(1);
@@ -132,7 +150,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
             }
             mgr.periodic_enabled = args[2] == "on";
             mgr.save()?;
-            println!("Periodic trim {}", if args[2] == "on" { "enabled" } else { "disabled" });
+            println!(
+                "Periodic trim {}",
+                if args[2] == "on" {
+                    "enabled"
+                } else {
+                    "disabled"
+                }
+            );
         }
         "stats" => {
             println!("Fstrim Statistics:");
