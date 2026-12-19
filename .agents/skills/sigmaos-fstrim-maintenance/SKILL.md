@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fstrim-maintenance
-description: Maintain SigmaOS-fstrim (system): TRIM/discard management for SSDs
+description: "Maintain SigmaOS-fstrim (system): TRIM/discard management for SSDs"
 ---
 
 # SigmaOS-fstrim Maintenance & Parity Skill
