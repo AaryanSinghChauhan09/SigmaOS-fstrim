@@ -7,3 +7,6 @@ category = "storage"
 provides = ["trim", "discard"]
 depends = []
 entrypoint = "sigmaos-fstrim"
+
+[maturity]
+status = "implemented"
