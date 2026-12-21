@@ -4,7 +4,7 @@ TRIM/discard management for SSDs
 
 ## Overview
 
-`SigmaOS-fstrim` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-fstrim` — TRIM/discard management for SSDs. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
