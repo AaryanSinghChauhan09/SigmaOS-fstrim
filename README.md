@@ -29,5 +29,5 @@ sigmaos-fstrim path
 
 ## See Also
 
-- [SigmaOS-storage-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-storage-manager)
-- [SigmaOS-filesystem-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager)
+- [SigmaOS-storage-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-storage-manager) — Storage device and filesystem management
+- [SigmaOS-file-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-file-manager) — File manager core - navigation, operations, previews; file registry CLI
