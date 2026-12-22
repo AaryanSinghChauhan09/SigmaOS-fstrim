@@ -6,7 +6,7 @@ TRIM/discard management for SSDs
 
 SigmaOS-fstrim is a SigmaOS component. **Category:** storage
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-fstrim`
 
 **Depends on:** (none)
 

@@ -8,5 +8,9 @@ provides = ["trim", "discard"]
 depends = []
 entrypoint = "sigmaos-fstrim"
 
+[contract]
+provides = ["sigmaos-fstrim"]
+depends_on = []
+
 [maturity]
 status = "implemented"
