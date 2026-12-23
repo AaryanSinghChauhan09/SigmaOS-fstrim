@@ -5,12 +5,10 @@ version = "0.1.0"
 language = "rust"
 license = "GPL-3.0-or-later"
 category = "storage"
-provides = ["trim", "discard"]
-depends = []
 entrypoint = "sigmaos-fstrim"
 
 [contract]
-provides = ["sigmaos-fstrim"]
+provides = ["sigmaos-fstrim", "trim", "discard"]
 depends_on = []
 
 [maturity]
