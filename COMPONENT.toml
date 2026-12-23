@@ -4,7 +4,7 @@ description = "TRIM/discard management for SSDs"
 version = "0.1.0"
 language = "rust"
 license = "GPL-3.0-or-later"
-category = "storage"
+category = "Storage"
 entrypoint = "sigmaos-fstrim"
 
 [contract]
