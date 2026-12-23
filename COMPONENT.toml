@@ -1,5 +1,5 @@
 [component]
-name = "fstrim"
+name = "SigmaOS-fstrim"
 description = "TRIM/discard management for SSDs"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
