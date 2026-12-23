@@ -27,6 +27,13 @@ sigmaos-fstrim stats
 sigmaos-fstrim path
 ```
 
+## Build & Test
+
+```sh
+cargo build
+cargo test
+```
+
 ## See Also
 
 - [SigmaOS-storage-manager](https://github.com/AaryanSinghChauhan09/SigmaOS-storage-manager) — Storage device and filesystem management
