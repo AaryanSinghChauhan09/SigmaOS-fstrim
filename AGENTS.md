@@ -56,3 +56,8 @@ cargo fmt --check
 - Covers `-a`/`-A`/`-I`/`-i`, `-t` filters, `-l/-o/-m` size suffixes,
   `-n -v` dry-run verbose, namespace mounts, `/dev/full`, non-UTF8 argv,
   argv[0] variants, `POSIXLY_CORRECT`, bogus/ambiguous options.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-fstrim-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
+- Also load `.agents/skills/sigmaos-debian-mint-parity/SKILL.md`, `.agents/skills/sigmaos-testing-and-verification/SKILL.md`, and `.agents/skills/sigmaos-docs-wiki-and-security/SKILL.md`.
