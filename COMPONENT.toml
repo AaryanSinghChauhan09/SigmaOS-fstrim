@@ -1,16 +1,14 @@
 [component]
 name = "SigmaOS-fstrim"
-description = "TRIM/discard management for SSDs"
 version = "0.1.0"
-language = "rust"
+description = "fstrim — discard unused blocks on a mounted filesystem (util-linux port)"
 license = "GPL-3.0-or-later"
-category = "Storage"
-entrypoint = "sigmaos-fstrim"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim"
 
 [contract]
-provides = ["sigmaos-fstrim", "trim", "discard"]
+provides = ["sigmaos-fstrim"]
 depends_on = []
 
 [maturity]
-status = "Implemented"
-test_evidence = "component-ci workflow runs fmt/clippy/build/test"
+level = "stable"
+tested = true
