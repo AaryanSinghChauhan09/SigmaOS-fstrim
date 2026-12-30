@@ -80,10 +80,10 @@ Maintainer: SigmaOS Contributors <sigmaos@users.noreply.github.com>
 Section: utils
 Priority: optional
 Depends: libc6
-Description: sigmaos-fstrim discards unused blocks on mounted filesystems via
- the FITRIM ioctl, with mountinfo/fstab/table-driven target selection
- and size/human-readable reporting. Faithful port of util-linux
- fstrim(8) 2.41.x including optstr and match-table parsing.
+Description: Discard unused blocks on mounted filesystems
+ sigmaos-fstrim is a faithful port of util-linux fstrim(8):
+ trim mounted filesystems via the FITRIM ioctl, with mount
+ table, fstab, and filter controls.
 EOF
 
 mkdir -p "$OUT"
