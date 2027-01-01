@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-fstrim/target/debug/sigmaos-fstrim: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-fstrim/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-fstrim/src/main.rs
