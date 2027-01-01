@@ -136,8 +136,17 @@ fn test_parse_table_stream_escapes() {
 #[test]
 fn test_get_mountpoint_root() {
     assert_eq!(ft::get_mountpoint(b"/"), Some(b"/".to_vec()));
-    // /tmp is a mountpoint on this host
-    assert_eq!(ft::get_mountpoint(b"/tmp"), Some(b"/tmp".to_vec()));
+    // /tmp is a mountpoint on some hosts but not others — derive the
+    // expectation from st_dev instead of assuming the runner layout.
+    use std::os::unix::fs::MetadataExt;
+    let tmp_dev = std::fs::metadata("/tmp").unwrap().dev();
+    let root_dev = std::fs::metadata("/").unwrap().dev();
+    let expected = if tmp_dev != root_dev {
+        b"/tmp".to_vec()
+    } else {
+        b"/".to_vec()
+    };
+    assert_eq!(ft::get_mountpoint(b"/tmp"), Some(expected));
 }
 
 #[test]
