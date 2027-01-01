@@ -31,3 +31,13 @@ Faithful Rust port of util-linux `fstrim(8)` 2.41.3
   paths verified identical to oracle.
 - libmount cache (`/run/blkid/blkid.tab`) parsing included; live udev
   state used where the oracle would use it.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `stable`
+- Regression-watch: keep parity audits green, respond to fleet issues, and document behavior changes in `wiki/`.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
