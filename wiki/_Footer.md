@@ -1,0 +1,1 @@
+**SigmaOS-fstrim** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-fstrim/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
