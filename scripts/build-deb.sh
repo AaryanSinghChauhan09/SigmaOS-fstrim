@@ -66,7 +66,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-fstrim"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_fstrim" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-fstrim" \
         "${STAGE}/usr/bin/sigmaos-fstrim"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-fstrim/copyright"
