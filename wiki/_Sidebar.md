@@ -1,6 +1,7 @@
 ## SigmaOS-fstrim
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-fstrim — Development Plan
 - [fstrim_Wiki](fstrim_Wiki.md) — SigmaOS-fstrim Component Wiki
 
 ## Fleet
